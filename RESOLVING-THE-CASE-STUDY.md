@@ -7,6 +7,8 @@ The Ethical Dilemma in the present case study of Violation of Privacy is whether
 Limit the personal information of the users.
 Provide administrative,physical and technical safegaurds.
 Provide greater protection against the data breach.
+
+
 3.Mention which solutions did you choose?Justify by relating it to NSPE cannons/code of ethics.
 
 I'll mention Cannon 1 of NSPE as the solution. i.e Engineers shall hold paramount the safety,health and welfare of the public in the performance of the professional duties.
